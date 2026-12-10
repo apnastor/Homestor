@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APNA STORE</title>
+<style>
+body{margin:0;font-family:Arial;background:#f1f3f6}
+header{background:#087b43;color:white;padding:18px;text-align:center}
+header h1{margin:0}
+.search{padding:12px;text-align:center}
+input{width:85%;padding:12px;border:1px solid #ccc;border-radius:6px}
+.categories{display:flex;justify-content:space-around;flex-wrap:wrap;background:white;padding:15px}
+.categories span{padding:8px;color:#087b43;font-weight:bold}
+h2{padding-left:12px}
+.products{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.product{background:white;padding:12px;text-align:center;border-radius:8px}
+.product img{width:100%;height:120px;object-fit:contain}
+.price{color:green;font-weight:bold}
+button{background:#087b43;color:white;border:0;padding:10px;border-radius:5px}
+</style>
+</head>
+<body>
+<header>
+<h1>APNA STORE</h1>
+<p>आपकी अपनी ऑनलाइन शॉपिंग दुकान</p>
+</header>
+<div class="search">
+<input placeholder="अपना सामान खोजें">
+</div>
+<div class="categories">
+<span>Grocery</span><span>Bags</span><span>Shoes</span>
+<span>Clothes</span><span>Slippers</span>
+</div>
+<h2>हमारे प्रोडक्ट</h2>
+<div class="products">
+<div class="product">
+<img src="https://placehold.co/200x150?text=Grocery">
+<h3>Grocery सामान</h3>
+<p class="price">₹100</p>
+<button onclick="order('Grocery सामान',100)">ऑर्डर करें</button>
+</div>
+<div class="product">
+<img src="https://placehold.co/200x150?text=Bag">
+<h3>School Bag</h3>
+<p class="price">₹350</p>
+<button onclick="order('School Bag',350)">ऑर्डर करें</button>
+</div>
+<div class="product">
+<img src="https://placehold.co/200x150?text=Shoes">
+<h3>Shoes</h3>
+<p class="price">₹500</p>
+<button onclick="order('Shoes',500)">ऑर्डर करें</button>
+</div>
+<div class="product">
+<img src="https://placehold.co/200x150?text=Clothes">
+<h3>Clothes</h3>
+<p class="price">₹400</p>
+<button onclick="order('Clothes',400)">ऑर्डर करें</button>
+</div>
+</div>
+<script>
+function order(name,price){
+let message="मुझे "+name+" चाहिए। कीमत ₹"+price;
+window.open("https://wa.me/?text="+encodeURIComponent(message));
+}
+</script>
+</body>
+</html>
